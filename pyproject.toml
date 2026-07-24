@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-agent-gateway"
+version = "0.1.0"
+description = "Reference security boundary for tool-using agents"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["secure_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
